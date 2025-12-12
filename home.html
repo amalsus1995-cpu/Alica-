@@ -1,0 +1,18 @@
+
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><title>الرئيسية</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script></head>
+<body>
+<h2>🏠 الصفحة الرئيسية</h2>
+<div class="card">مرحباً بك في موقع بيتكوين كاش</div>
+<div class="menu">
+<a href="ads.html">📺 الإعلانات</a>
+<a href="wallet.html">💼 المحفظة</a>
+<a href="profile.html">👤 الملف</a>
+<a href="#" onclick="logout()">🚪 خروج</a>
+</div>
+<script>
+async function logout(){await supabase.auth.signOut();location.href="index.html";}
+</script></body></html>
